@@ -1,4 +1,4 @@
-# Chapter 9 useEffect Hook
+# <u>`Chapter 9 useEffect Hook`</u>
 
 ## useEffect का basic syntax
 
@@ -8,7 +8,7 @@ useEffect(() => {
 }, []);
 </pre></code>
 
-- `useEffect` में मुख्यतः दो चीजें होती हैं:
+- **`useEffect`** में मुख्यतः दो चीजें होती हैं:
 1. Effect function
 2. Dependency array
 
@@ -22,7 +22,7 @@ useEffect(() => {
 
 - इसका मतलब: हर render के बाद effect चलेगा।
 
-- अगर `name` और `num` दोनों state हैं, तो दोनों में change होने पर component re-render होगा और effect फिर चलेगा।
+- अगर **`name`** और **`num`** दोनों state हैं, तो दोनों में change होने पर component re-render होगा और effect फिर चलेगा।
 
 ## 2. Empty dependency array `[]`
 
@@ -32,9 +32,7 @@ useEffect(() => {
 }, []);
 </pre></code>
 
-इसका मतलब: Component के initial mount के बाद effect चलेगा।
-
-इसलिए सामान्य तौर पर:
+- इसका मतलब: Component के initial mount के बाद effect चलेगा। इसलिए सामान्य तौर पर:
 
 <code><pre>
 Page/Component mount
@@ -44,7 +42,7 @@ useEffect
 effect runs
 </pre></code>
 
-- बाद में `name` या `num` change होने पर यह effect दोबारा नहीं चलेगा।
+- बाद में **`name`** या **`num`** change होने पर यह effect दोबारा नहीं चलेगा।
 
 ## 3. सिर्फ `name` dependency
 
@@ -133,8 +131,8 @@ Effect
 
 - Cleanup बहुत useful है जब आपने कोई ऐसी चीज शुरू की हो जिसे बाद में रोकना हो:
 
-    - `setInterval`
-    - `setTimeout`
+    - **`setInterval`**
+    - **`setTimeout`**
     - event listeners
     - subscriptions
     - WebSocket connections
@@ -172,13 +170,13 @@ useEffect(() => {
 }, [name]);
 </pre></code>
 
-**WHAT**: `console.log()`
+**WHAT**: **`console.log()`**
 
-**WHEN**: `name` change होने पर + initial mount
+**WHEN**: **`name`** change होने पर + initial mount
 
 ## useEffect + Cleanup का पूरा flow
 
-अगर:
+**अगर:**
 
 <code><pre>
 useEffect(() => {
@@ -229,4 +227,4 @@ Component unmount
 Cleanup
 </pre></code>
 
-- इस case में नया `Running useEffect` नहीं चलेगा, क्योंकि component ही हट चुका है।
+- इस case में नया **`Running useEffect`** नहीं चलेगा, क्योंकि component ही हट चुका है।

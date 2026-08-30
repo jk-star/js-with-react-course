@@ -1,8 +1,8 @@
-# Chapter 8 useState Hook
+# <u>`Chapter 8 useState Hook`</u>
 
 ## बिना `useState` के problem
 
-अगर:
+**अगर:**
 
 <code><pre>
 let name = "Mango";
@@ -17,10 +17,10 @@ const changeName = () => {
 
 ## `useState` solution
 
-- पहले import: `import { useState } from "react";` 
-- फिर: `const [name, setName] = useState("Mango");`
+- पहले import: **`import { useState } from "react";`** 
+- फिर: **`const [name, setName] = useState("Mango");`**
 
-इसे ऐसे समझिए:
+**इसे ऐसे समझिए:**
 
 <code><pre>
 name
@@ -35,7 +35,7 @@ state बदलने वाला function
 
 और: **`useState("Mango")`** में "Mango" initial state है।
 
-अब button:
+**अब button:**
 
 <code><pre>
 &lt;button onClick={changeName}&gt;
@@ -43,7 +43,7 @@ state बदलने वाला function
 &lt;/button&gt;
 </pre></code>
 
-और function:
+**और function:**
 
 <code><pre>
 const changeName = () => {
@@ -51,7 +51,7 @@ const changeName = () => {
 };
 </pre></code>
 
-UI: `<h2>Hello {name}</h2>`
+UI: **`<h2>Hello {name}</h2>`**
 
 ## पूरा छोटा example
 

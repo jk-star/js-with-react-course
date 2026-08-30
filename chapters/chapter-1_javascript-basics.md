@@ -1,16 +1,16 @@
-# Chapter 1 JavaScript Basics
+# <u>`Chapter 1 JavaScript Basics`</u>
 
 ## What is JavaScript?
 
 - JavaScript (JS) ek programming language hai jo websites ko interactive aur dynamic banati hai.
 
-Simple words me:
+**Simple words me:**
 
 - HTML → Website ka structure banata hai.
 - CSS → Website ko design aur style deta hai.
 - JavaScript (JS) → Website me functionality aur logic add karta hai.
 
-Example
+**Example**
 
 Agar kisi website par:
 
@@ -62,7 +62,7 @@ let data = null;         // Null
 let value;               // Undefined
 </pre></code>
 
-- इसके अलावा JavaScript में `BigInt` और `Symbol` भी primitive types हैं।
+- इसके अलावा JavaScript में **`BigInt`** और **`Symbol`** भी primitive types हैं।
 
 **Non-Primitive / Reference Types:**
 
@@ -97,7 +97,7 @@ let b = 10.5;     // decimal
 let c = 2e3;      // exponential = 2000
 </pre></code>
 
-- एक **important correction:** JavaScript में अलग `integer` और `float` data types नहीं होते। सामान्य integers और decimal values दोनों का type `number` ही होता है:
+- एक **important correction:** JavaScript में अलग **`integer`** और **`float`** data types नहीं होते। सामान्य integers और decimal values दोनों का type **`number`** ही होता है:
 
 <code><pre>
 console.log(typeof 10);    // "number"
@@ -114,10 +114,10 @@ let isLoggedIn = true;
 let isAdmin = false;
 </pre></code>
 
-- `true` → condition सही है
-- `false` → condition गलत है
+- **`true`** → condition सही है
+- **`false`** → condition गलत है
 
-Example:
+**Example:**
 
 <code><pre>
 let age = 25;
@@ -167,7 +167,7 @@ let fruits = {
 };
 </pre></code>
 
-यहाँ:
+**यहाँ:**
 
 <code><pre>
 fruit1 → key
@@ -179,13 +179,13 @@ Orange → value
 
 Object की value access:
 
-- `console.log(fruits.fruit1);` या: `console.log(fruits["fruit1"]);`
+- **`console.log(fruits.fruit1);`** या: **`console.log(fruits["fruit1"]);`**
 
 ## B. Array [ ]
 
 - Array में multiple values रख सकते हैं:
 
-`let fruits = ["Mango", "Orange", "Apple"];`
+**`let fruits = ["Mango", "Orange", "Apple"];`**
 
 - Array में values को index से access करते हैं और indexing 0 से शुरू होती है:
 
@@ -197,7 +197,7 @@ Object की value access:
   2        Apple
  </pre> </code>
 
-इसलिए:
+**इसलिए:**
 
 <code><pre>
 console.log(fruits[0]); // Mango

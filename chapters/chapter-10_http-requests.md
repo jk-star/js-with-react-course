@@ -1,4 +1,4 @@
-# Chapter 10 HTTP Requests
+# <u>`Chapter 10 HTTP Requests`</u>
 
 ## HTTP Request क्या है?
 
@@ -52,11 +52,11 @@ DELETE  /users/10       → User 10 हटाओ
 
 **1. `fetch()`**
 
-- `fetch("https://example.com/api/users")`
+- **`fetch("https://example.com/api/users")`**
 
 **2. ``Axios``**
 
-- `axios.get("https://example.com/api/users")`
+- **`axios.get("https://example.com/api/users")`**
 
 - Axios एक external library है, जबकि **`fetch`** modern browsers में built-in Web API है।
 

@@ -1,4 +1,4 @@
-# Chapter 11 synchronous, asynchronous
+# <u>`Chapter 11 synchronous, asynchronous`</u>
 ## synchronous, asynchronous
 
 ## 1. Synchronous = लाइन से काम
@@ -61,13 +61,13 @@ Result मिला
 ## 3. API इसी तरह asynchronous होती है
 
 - React से आपने backend को पूछा: "मुझे users का data दो।"
-- `fetch("/users");`
+- **`fetch("/users");`**
 - Backend को response देने में 2 seconds लग सकते हैं।
 - इसलिए JavaScript उस response का इंतजार करते हुए बाकी काम कर सकती है।
 
 ## 4. Promise क्या है?
 - Promise = future में मिलने वाले result का promise.
-- जब आपने: `fetch("/users");`
+- जब आपने: **`fetch("/users");`**
 - किया, तो users का data उसी moment नहीं मिला।
 - आपको एक Promise मिला:
 <code><pre>
@@ -120,7 +120,7 @@ await → इस Promise का result आने तक इस function मे�
 | Synchronous  | एक काम के बाद दूसरा                    |
 | Asynchronous | काम शुरू, result बाद में               |
 | Promise      | Future result                          |
-| `async`      | Function asynchronous काम handle करेगा |
-| `await`      | Result आने तक इस function में आगे wait |
+| **`async`**      | Function asynchronous काम handle करेगा |
+| **`await`**      | Result आने तक इस function में आगे wait |
 
 - और **`.then()`** अभी छोड़ देते हैं। पहले **`async/await`** properly समझते हैं, फिर **`.then()`** बहुत आसानी से समझ आएगा।

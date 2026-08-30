@@ -1,10 +1,10 @@
-# JavaScript Events And Classes
+# <u>`Chapter 4 JavaScript Events And Classes`</u>
 
 ## JavaScript Events
 
-Event का मतलब है—कोई activity होने पर JavaScript code execute करना।
+- Event का मतलब है—कोई activity होने पर JavaScript code execute करना।
 
-जैसे user ने:
+**जैसे user ने:**
 
 - button click किया → click
 - form submit किया → submit
@@ -43,7 +43,7 @@ Flow बहुत simple है:
 
 - Class को आप एक blueprint/template समझ सकती हैं, जिससे objects बनाए जाते हैं।
 
-Basic syntax: `class Person { }`
+**Basic syntax: `class Person { }`**
 
 <code><pre>
 class Person {
@@ -56,7 +56,7 @@ class Person {
 
 - constructor एक special method है जो new से object बनाते समय automatically execute होता है।
 
-`const person1 = new Person();`
+**`const person1 = new Person();`**
 
 - this = जिस current object के साथ हम काम कर रहे हैं।
 
@@ -84,7 +84,7 @@ const person = new Person();
 person.callName();
 </pre></code>
 
-Output: `John Mango`
+**Output: `John Mango`**
 
 ## super() क्यों लगाया?
 
@@ -109,7 +109,7 @@ class Person extends Human {
 }
 </pre></code>
 
-- `super()` parent class के constructor को call करता है।
+- **`super()`** parent class के constructor को call करता है।
 
 ## ES6+ JavaScript में भी constructor, this और super पूरी तरह valid और बहुत important हैं:
 

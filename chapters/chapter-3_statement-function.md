@@ -1,4 +1,4 @@
-# Chapter 3 Conditional Statements And Functions
+# <u>`Chapter 3 Conditional Statements And Functions`</u>
 
 ## JavaScript Conditional Statements
 
@@ -7,7 +7,7 @@
 
 ## 1. if
 
-Syntax:
+**Syntax:**
 
 <code><pre>
 if (condition) {
@@ -15,7 +15,7 @@ if (condition) {
 }
 </pre></code>
 
-Example:
+**Example:**
 
 <code><pre>
 let a = 10;
@@ -38,7 +38,7 @@ if (a === 10) {
 }
 </pre></code>
 
-Flow:
+**Flow:**
 
 <code><pre>
     condition
@@ -73,7 +73,7 @@ if (a === 10) {
 
 - जब एक value को कई possible values से compare करना हो, तब switch useful हो सकता है।
 
-Basic syntax:
+**Basic syntax:**
 
 <code><pre>
 switch (expression) {
@@ -91,7 +91,7 @@ switch (expression) {
 }
 </pre></code>
 
-Example:
+**Example:**
 
 <code><pre>
 let a = 10;
@@ -113,7 +113,7 @@ switch (a) {
 
 - switch case matching **strict comparison (===) जैसा behavior** करती है।
 
-इसलिए:
+**इसलिए:**
 
 <code><pre>
 let a = "10";
@@ -128,7 +128,7 @@ switch (a) {
 }
 </pre></code>
 
-Output: `Not matched`
+Output: **`Not matched`**
 
 ## Function क्या है?
 
@@ -152,7 +152,7 @@ function hello(value) {
 hello("Mango");
 </pre></code>
 
-यहाँ:
+**यहाँ:**
 
 - value → **parameter**
 - "Mango" → **argument**
@@ -171,7 +171,7 @@ hello("Mango");
 
 - इसे function expression कहते हैं।
 
-- यहाँ generally `const` अच्छा choice है, अगर function variable को बाद में reassign नहीं करना है।
+- यहाँ generally **`const`** अच्छा choice है, अगर function variable को बाद में reassign नहीं करना है।
 
 ## Arrow Function ⭐
 

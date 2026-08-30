@@ -1,8 +1,8 @@
-# Chapter 7 React Props
+# <u>`Chapter 7 React Props`</u>
 
 - **Props — Parent से Child Component में data भेजना।**
 
-मान लीजिए `App.js` में `data` है:
+मान लीजिए **`App.js`** में **`data`** है:
 
 <code><pre>
 const users = [
@@ -12,7 +12,7 @@ const users = [
 ];
 </pre></code>
 
-- और `App` parent component है, जबकि `UserDetail` child component है।
+- और **`App`** parent component है, जबकि **`UserDetail`** child component है।
 
 ## Parent से data ऐसे भेज सकते हैं:
 
@@ -22,7 +22,7 @@ const users = [
 &lt;UserDetail name={users[2].name} age={users[2].age} /&gt;
 </pre></code>
 
-- यहाँ `name` और `age` props हैं।
+- यहाँ **`name`** और **`age`** props हैं।
 
 ## Child component में इन्हें receive करेंगे: 
 
@@ -53,7 +53,7 @@ props.name / props.age
 
 ## Props का नाम props होना mandatory नहीं
 
-Technically:
+**Technically:**
 
 <code><pre>
 function UserDetail(x) {
@@ -65,9 +65,9 @@ function UserDetail(x) {
 
 **लेकिन convention:**
 
-`function UserDetail(props) {`
+**`function UserDetail(props) {`**
 
-- है, इसलिए `props` लिखना ज्यादा `readable` है।
+- है, इसलिए **`props`** लिखना ज्यादा **`readable`** है।
 
 ## Modern React में अक्सर destructuring करेंगे:
 
@@ -82,7 +82,7 @@ function UserDetail({ name, age }) {
 }
 </pre></code>
 
-ये:
+**ये:**
 
 <code><pre>
 props.name
@@ -93,7 +93,7 @@ props.age
 
 ## CSS को Component-wise रखना
 
-- Lecture में `UserDetail.css` बनाया जा रहा है। यह organization के लिए अच्छा pattern है:
+- Lecture में **`UserDetail.css`** बनाया जा रहा है। यह organization के लिए अच्छा pattern है:
 
 <code><pre>
 components/
@@ -102,13 +102,13 @@ components/
     └── UserDetail.css
 </pre></code>
 
-- फिर `UserDetail.js` में:
+- फिर **`UserDetail.js`** में:
 
-`import "./UserDetail.css";`
+**`import "./UserDetail.css";`**
 
 और:
 
-`<div className="border2">`
+**`<div className="border2">`**
 
 **Parent Component → props भेजता है → Child Component props receive करता है → JSX में {props.name} जैसी values render करता है।**
 
@@ -120,7 +120,7 @@ components/
 &lt;/div&gt;
 </pre></code>
 
-`Border.js`
+**`Border.js`**
 
 <code><pre>
 import "./Border.css";
@@ -152,9 +152,9 @@ export default Border;
 
 ## Composition क्या है?
 
-- एक component के अंदर दूसरे components/content को combine करना broadly `composition` कहलाता है।
+- एक component के अंदर दूसरे components/content को combine करना broadly **`composition`** कहलाता है।
 
-जैसे:
+**जैसे:**
 
 <code><pre>
 &lt;Border&gt;
@@ -162,7 +162,7 @@ export default Border;
 &lt;/Border&gt;
 </pre></code>
 
-- `Border` को यह जानने की जरूरत नहीं कि अंदर `UserDetail` आएगा, heading आएगी या पूरा form।
+- **`Border`** को यह जानने की जरूरत नहीं कि अंदर **`UserDetail`** आएगा, heading आएगी या पूरा form।
 
 <code><pre>
 &lt;div className="borderDesign"&gt;
@@ -176,9 +176,9 @@ export default Border;
 
 - अब lecture की दूसरी problem थी।
 
-Common border CSS: `borderDesign`
+Common border CSS: **`borderDesign`**
 
-- चाहिए, लेकिन किसी particular जगह additional:  `marginBorder` भी चाहिए। 
+- चाहिए, लेकिन किसी particular जगह additional:  **`marginBorder`** भी चाहिए। 
 
 **Parent:**
 
@@ -188,7 +188,7 @@ Common border CSS: `borderDesign`
 &lt;/Border&gt;
 </pre></code>
 
-`Border` component में:
+**`Border`** component में:
 
 <code><pre>
 function Border(props) {
@@ -202,7 +202,7 @@ function Border(props) {
 }
 </pre></code>
 
-`<div class="borderDesign marginBorder">`
+**`<div class="borderDesign marginBorder">`**
 
 - यानी element पर **दो CSS classes** लग गईं।
 
@@ -230,4 +230,4 @@ function Border({ children, className = "" }) {
 &lt;/Border&gt;
 </pre></code>
 
-- Component के opening और closing tags के बीच जो content दिया जाता है, React उसे `children` prop के रूप में component तक पहुँचाता है।
+- Component के opening और closing tags के बीच जो content दिया जाता है, React उसे **`children`** prop के रूप में component तक पहुँचाता है।

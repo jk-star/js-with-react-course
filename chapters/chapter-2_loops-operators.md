@@ -1,11 +1,11 @@
-# Chapter-2 Loops Operators
+# <u>`Chapter-2 Loops Operators`</u>
 
-- Loop = किसी `operation` को बार-बार repeat करना।
+- Loop = किसी **`operation`** को बार-बार repeat करना।
 - जैसे 1 से 10 तक numbers print करने हों, तो 10 बार console.log() लिखने की जगह loop लगाएंगे।
 
 ## 1. for Loop
 
-Syntax:
+**Syntax:**
 
 <code><pre>
 for (initialization; condition; increment/decrement) {
@@ -13,7 +13,7 @@ for (initialization; condition; increment/decrement) {
 }
 </pre></code>
 
-Example:
+**Example:**
 
 <code><pre>
 for (let i = 0; i < 10; i++) {
@@ -22,7 +22,7 @@ for (let i = 0; i < 10; i++) {
 </pre></code>
 
 ## 2. while Loop
-Syntax:
+**Syntax:**
 
 <code><pre>
 while (condition) {
@@ -30,7 +30,7 @@ while (condition) {
 }
 </pre></code>
 
-Example:
+**Example:**
 
 <code><pre>
 let i = 0;
@@ -116,13 +116,13 @@ console.log(a === b); // false
 
 ## == — Loose Equality
 - Type conversion कर सकता है और फिर values compare करता है।
-`1 == "1"`
+**`1 == "1"`**
 
 ## === — Strict Equality
 
 Value + Type दोनों same होने चाहिए।
 
-`1 === "1"` // false
+**`1 === "1"`** // false
 
 ## 4. Logical Operators
 
